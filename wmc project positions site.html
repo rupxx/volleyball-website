@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Positions</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    html {
+            scroll-behavior: smooth;
+        }
+        #myBtn {
+            display: none;
+            position: fixed; 
+            bottom: 20px; 
+            right: 20px; 
+            z-index: 99;
+            border: none;
+            outline: none; 
+            background-color: #007bff; 
+            color: white; 
+            cursor: pointer; 
+            padding: 13px; 
+            border-radius: 10px; 
+            font-size: 18px; 
+        }
+
+        #myBtn:hover {
+            background-color: #555; /* Add a dark-grey background on hover */
+        }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        .navbar {
+            background-color: #343a40;
+        }
+        .navbar-brand {
+            color: white;
+        }
+        .dropdown-menu {
+            background-color: #343a40;
+        }
+        .dropdown-item {
+            color: white;
+        }
+        .dropdown-item:hover {
+            background-color: #495057;
+            color: white;
+        }
+        .jumbotron {
+            background-color: #007bff;
+            color: white;
+            padding: 3rem;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        footer {
+            background-color: #343a40;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <button onclick="topFunction()" id="myBtn" title="Go to top">Top</button>
+    <script>
+        let mybutton = document.getElementById("myBtn");
+        
+        window.onscroll = function() {scrollFunction()};
+        
+        function scrollFunction() {
+          if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+            mybutton.style.display = "block";
+          } else {
+            mybutton.style.display = "none";
+          }
+        }
+        
+        function topFunction() {
+          document.body.scrollTop = 0;
+          document.documentElement.scrollTop = 0;
+        }
+        </script>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container-fluid">
+            <img class="navbar-brand" src="img/—Pngtree—orange texture volleyball clipart_5575605.png" width="60" height="70" alt="Volleyball">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link" href="wmc project home site.html">
+                            Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="wmc project positions site.html">Positions</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="wmc project buying site.html">Shop</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="impressum.html">Disclaimer</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="jumbotron">
+        <h1>Positions</h1>
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-hover">
+            <thead class="table">
+                <tr>
+                    <th scope="col" class="text-center">Video</th>
+                    <th scope="col" class="text-center">Name</th>
+                    <th scope="col" class="text-center">Description</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="text-center">
+                        <iframe width="250" height="150" src="https://www.youtube.com/embed/9By5PmMYGXE" title="How to Play Setter | Volleyball Positions EXPLAINED" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>                    </td>
+                    <td class="text-center">Setter</td>
+                    <td><p>The playmaker and coordinator of the offense.</p>
+                        <p>Sets up the ball for attackers (spikers) to hit.</p>
+                        <p>Makes quick decisions on where to direct the ball.</p>
+                        <p>Usually the second contact after the pass or dig.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="text-center">
+                        <iframe width="250" height="150" src="https://www.youtube.com/embed/KIdAiuhwea4" title="How to Play Outside Hitter | Volleyball Positions Explained" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>                    </td>
+                    <td class="text-center">Outside Hitter (Left-Side Hitter)</td>
+                    <td><p>A primary attacker and versatile player.</p>
+                        <p>Attacks balls from the left side of the court.</p>
+                        <p>Receives serves and plays in the back row when needed.</p>
+                        <p>Performs both offensive and defensive duties.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="text-center">
+                        <iframe width="250" height="150" src="https://www.youtube.com/embed/im1wA2wWjSM" title="How to Play Opposite Hitter | Volleyball Positions Explained" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>                    </td>
+                    <td class="text-center">Opposite Hitter (Right-Side Hitter)</td>
+                    <td><p>A secondary attacker and blocker.</p>
+                        <p>Attacks balls from the right side of the court.</p>
+                        <p>Blocks the opponent's outside hitters.</p>
+                        <p>Provides backup setting in case the setter digs the ball.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="text-center">
+                        <iframe width="250" height="150" src="https://www.youtube.com/embed/lOhBRdcQjao" title="Middle Blocker Highlights (USAV 2022 Volleyball Tournament)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>                    </td>
+                    <td class="text-center">Middle Blocker (Middle Hitter)</td>
+                    <td>
+                        <p>The team's primary blocker and quick attacker.</p>
+                        <p>Blocks opponents’ attacks, especially at the net.</p>
+                        <p>Executes quick attacks from the middle of the court.</p>
+                        <p>Covers tips and defends against off-speed shots.</p>
+                    </td>                
+                </tr>
+                <tr>
+                    <td class="text-center">
+                        <iframe width="250" height="150" src="https://www.youtube.com/embed/Y7X9Z9Uzglc" title="The volleyball libero, explained | Position basics and rules" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>                    </td>
+                    <td class="text-center">Libero</td>
+                    <td><p>A defensive specialist.</p>
+                        <p>Receives serves and performs digs in the back row.</p>
+                        <p>Cannot attack, serve, or block.</p>
+                        <p>Wears a different-colored jersey and has unlimited substitutions with back-row players.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="text-center">
+                        <iframe width="250" height="150" src="https://www.youtube.com/embed/dWQoFgbbr9g" title="What does a division 1 defensive specialist look like?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>                    </td>
+                    <td class="text-center">Defensive Specialist</td>
+                    <td><p>A substitute for back-row players.</p>
+                        <p>Focuses on serve receive and digging.</p>
+                        <p>Replaces weaker defensive players but does not play the front row.</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="text-center">
+                        <a href="https://www.instagram.com/reel/DBCCXpxgcIj/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==">Link to the video</a>
+                    </td>
+                    <td class="text-center">Serving Specialist</td>
+                    <td><p>A player brought in solely to serve.</p>
+                        <p>Substitutes for another player to perform a strong or strategic serve.</p>
+                        <p>Often used in tight situations to gain an advantage.</p>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        </div>
+    </div>
+
+    <footer class="mt-4">
+        <p><i class="bi bi-c-circle-fill"></i> Copyright 2025 Volleyball Website, made by Rupayan Saha</p>
+        <a href="impressum.html">Disclaimer</a>
+    </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
