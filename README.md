@@ -2,6 +2,8 @@
 
 School project for WMC at HTL Spengergasse: a static multi-page website about volleyball.
 
+> **Note:** This is an early school project from my 2nd year at HTL Spengergasse (2024/25), when we were just learning HTML and CSS. It's left as it was handed in, so the code and design are still beginner-level.
+
 ![Home page](docs/home.png)
 
 ## Pages
